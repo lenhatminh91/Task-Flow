@@ -1,0 +1,20 @@
+{
+  "name": "taskflow",
+  "private": true,
+  "version": "1.0.0",
+  "description": "TaskFlow - Team Project and Task Management System (Group 7, ICT Project Development)",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "postinstall": "npm install --prefix taskflow-backend && npm install --prefix taskflow-frontend",
+    "dev": "node dev.js",
+    "reset-db": "npm run reset-db --prefix taskflow-backend",
+    "test": "node --no-warnings=ExperimentalWarning tests/run-tests.js",
+    "test:setup": "npx playwright install chromium"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.0"
+  }
+}
